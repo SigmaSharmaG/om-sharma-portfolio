@@ -12,6 +12,8 @@ import ProtectedRoute from './routes/ProtectedRoute'
 import DashboardLayout from './layouts/DashboardLayout'
 import Dashboard from './pages/admin/Dashboard'
 import Login from './pages/admin/Login'
+import Hero from './pages/admin/Hero'
+import Enquiries from './pages/admin/Enquiries'
 function App() {
 
   return (
@@ -32,6 +34,10 @@ function App() {
         <Route element={<ProtectedRoute />}>
           <Route path='/admin' element={<DashboardLayout/>}>
             <Route index element={<Dashboard/>}/>
+            <Route path='hero' element={<Hero/>}/>
+            <Route path='enquiries' element={<Enquiries/>}/>
+
+
           </Route>
         </Route>
 

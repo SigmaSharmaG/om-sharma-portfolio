@@ -1,14 +1,18 @@
 import React from 'react'
 import { Outlet } from 'react-router-dom'
+import Sidebar from '../components/dashboard/Sidebar'
+import Header from '../components/dashboard/Header'
+
 
 const DashboardLayout = () => {
   return (
-    <div>
+    <div className='min-h-screen flex bg-surface-lowest'>
         {/* Sidebar */}
-
-        {/* Topbar */}
+        <Sidebar/>
         
-        <main>
+        <main className='flex-1 flex flex-col'>
+          {/* Topbar */}
+            <Header/>
             <Outlet/>
         </main>
     </div>
