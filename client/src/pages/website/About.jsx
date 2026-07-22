@@ -1,6 +1,6 @@
 import React from 'react'
-import ombhaiya from '../assets/img1p.jpg'
-import Footer from '../components/Footer'
+import ombhaiya from '../../assets/img1p.jpg'
+import Footer from '../../components/Footer'
 const About = () => {
     return (
         <div className=' bg-[#050505]'>
@@ -62,7 +62,7 @@ const About = () => {
 
             </section>
 
-            <Footer />
+            
         </div>
     )
 }

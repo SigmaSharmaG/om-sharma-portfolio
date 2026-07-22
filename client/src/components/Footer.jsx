@@ -9,7 +9,7 @@ const Footer = () => {
         { label: "Contact", path: "/contact" },
     ]
     return (
-        <div className='bg-[#050505] text-white px-12 border-t border-gray-800 py-20 space-y-20'>
+        <div className='bg-[#050505] text-white px-12 border-t border-gray-800 py-20 space-y-20 '>
             <div className='flex w-full max-w-7xl mx-auto flex-col md:flex-row gap-10 justify-between'>
                 <div className='max-w-sm space-y-5'>
                     <p className='text-2xl font-semibold '>Om Sharma Photography</p>

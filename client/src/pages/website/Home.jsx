@@ -1,14 +1,14 @@
 import React from 'react'
-import hero1 from "../assets/hero-1.jpg";
-import hero2 from "../assets/hero-2.jpg";
-import hero3 from "../assets/hero-3.jpg";
-import hero4 from "../assets/hero-4.jpeg";
-import hero5 from "../assets/hero-5.jpeg";
-import hero6 from "../assets/hero-6.JPG";
+import hero1 from "../../assets/hero-1.jpg";
+import hero2 from "../../assets/hero-2.jpg";
+import hero3 from "../../assets/hero-3.jpg";
+import hero4 from "../../assets/hero-4.jpeg";
+import hero5 from "../../assets/hero-5.jpeg";
+import hero6 from "../../assets/hero-6.JPG";
 import { Menu, X, MoveRightIcon, MoveLeft } from "lucide-react";
-import Footer from '../components/Footer';
-import img from "../assets/img1p.jpg";
-import img2 from "../assets/img2p.jpg";
+import Footer from '../../components/Footer';
+import img from "../../assets/img1p.jpg";
+import img2 from "../../assets/img2p.jpg";
 import {Link} from "react-router-dom"
 
 const Home = () => {
@@ -84,7 +84,6 @@ const Home = () => {
         <Link to='/contact' className='py-3 px-10 uppercase bg-[#C5932A] w-max font-semibold text-sm'>Book a session</Link>
       </section>
 
-      <Footer/>
 
 
     </div>

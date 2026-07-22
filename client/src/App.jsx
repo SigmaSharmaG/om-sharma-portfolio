@@ -1,26 +1,44 @@
 import { useState } from 'react'
 import './App.css'
 import Navbar from './components/Navbar'
-import Home from './pages/Home'
-import { Routes,Route } from 'react-router-dom'
-import Portfolio from './pages/Portfolio'
-import Service from './pages/Service'
-import About from './pages/About'
-import Contact from './pages/Contact'
+import Home from './pages/website/Home'
+import { Routes, Route } from 'react-router-dom'
+import Portfolio from './pages/website/Portfolio'
+import Service from './pages/website/Service'
+import About from './pages/website/About'
+import Contact from './pages/website/Contact'
+import WebsiteLayout from './layouts/WebsiteLayout'
+import ProtectedRoute from './routes/ProtectedRoute'
+import DashboardLayout from './layouts/DashboardLayout'
+import Dashboard from './pages/admin/Dashboard'
+import Login from './pages/admin/Login'
 function App() {
-  
+
   return (
     <>
-      <Navbar/>
+
       <Routes>
-        <Route path='/' element={<Home/>}/>
-        <Route path='/portfolio' element={<Portfolio/>}/>
-        <Route path='/services' element={<Service/>}/>
-        <Route path='/about' element={<About/>}/>
-        <Route path='/contact' element={<Contact/>}/>
+        {/* Public */}
+        <Route path='/' element={<WebsiteLayout />}>
+          <Route index element={<Home />} />
+          <Route path='/portfolio' element={<Portfolio />} />
+          <Route path='/services' element={<Service />} />
+          <Route path='/about' element={<About />} />
+          <Route path='/contact' element={<Contact />} />
+        </Route>
+
+        {/* Admin */}
+        <Route path='/admin/login' element={<Login/>}/>
+        <Route element={<ProtectedRoute />}>
+          <Route path='/admin' element={<DashboardLayout/>}>
+            <Route index element={<Dashboard/>}/>
+          </Route>
+        </Route>
 
       </Routes>
-      
+
+
+
     </>
   )
 }

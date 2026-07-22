@@ -1,6 +1,6 @@
 import React from 'react'
-import Card from '../components/Card'
-import Footer from '../components/Footer';
+import Card from '../../components/Card'
+import Footer from '../../components/Footer';
 const Service = () => {
     const cards = [
         {
@@ -55,7 +55,7 @@ const Service = () => {
                 }
             </div>
 
-            <div className='space-y-5'>
+            <div className='space-y-5 pb-10'>
             <p className='uppercase text-[#C5932A] tracking-[4px] text-sm sm:text-md text-center'>Faq</p>
                 <h2 className='text-white text-2xl md:text-4xl font-montserrat text-center'>Common Question</h2>
                 {/* Arrodian */}
@@ -77,7 +77,7 @@ const Service = () => {
 
             </div>
 
-            <Footer/>
+            
 
 
         </div>

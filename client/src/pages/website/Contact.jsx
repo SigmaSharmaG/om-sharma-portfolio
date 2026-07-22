@@ -1,5 +1,5 @@
 import React from 'react'
-import Footer from '../components/Footer'
+import Footer from '../../components/Footer'
 import { Mail, Phone, MapPin, } from 'lucide-react';
 
 
@@ -88,7 +88,7 @@ const Contact = () => {
                 </div>
             </div>
 
-            <Footer />
+           
         </div>
     )
 }
