@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 
 import React from 'react'
+import { Link } from 'react-router-dom';
 const Dashboard = () => {
   let cards = [1, 2, 3, 4, 5, 6, 7, 8];
   let enq = [1, 2, 3, 4];
@@ -83,7 +84,7 @@ const Dashboard = () => {
         <p className='font-body text-sm text-secondary-container font-medium'>Om Sharma Studio operational health and portfolio performance.</p>
       </div>
 
-      <div className='grid grid-cols-4 gap-4 max-w-7xl mx-auto'>
+      <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 max-w-7xl mx-auto'>
         {
           dashboardStats.map((stats) => {
             const Icon = stats.icon;
@@ -97,7 +98,7 @@ const Dashboard = () => {
           })
         }
 
-        <div className='col-span-2 bg-surface-dim rounded-2xl border border-primary-container/20 hover:border-primary-container transition-all p-5 space-y-4'>
+        <div className='md:col-span-2 bg-surface-dim rounded-2xl border border-primary-container/20 hover:border-primary-container transition-all p-5 space-y-4'>
           <span className="bg-primary-container/20 p-2 rounded-lg inline-flex">
             <CircleDollarSign className="text-primary-container w-6 h-6" />
           </span>
@@ -110,27 +111,31 @@ const Dashboard = () => {
 
       </div>
 
-      <div className='grid grid-cols-[4fr_2fr] gap-4 max-w-7xl mx-auto'>
-        <div className='p-5 px-7 bg-surface-dim rounded-2xl border border-primary-container/20 min-h-120'>
+      <div className='grid lg:grid-cols-[4fr_2fr] gap-4 max-w-7xl mx-auto'>
+        <div className='p-5 md:px-7 bg-surface-dim rounded-2xl border border-primary-container/20 min-h-120'>
           {/* Recent enquiries */}
           <div className='flex items-center justify-between mb-7 '>
             <h2 className='font-display text-3xl text-secondary pl-5 border-l border-primary-container'>Recent Enquiries</h2>
-            <p className='uppercase text-primary-container text-sm font-body font-semibold'>View All</p>
+            <Link to='/admin/enquiries' className='uppercase text-primary-container text-sm font-body font-semibold'>View All</Link>
           </div>
           {
             enq.map((e) => {
-              return <div className='flex items-center gap-5 p-4 hover:bg-surface-container rounded-md'>
-                <div className='h-10 w-10 rounded-full bg-on-primary'>
-                  {/* Avatar */}
-                </div>
-                <div className='flex-1'>
-                  <p className='text-secondary font-body font-bold '>Ritik Awasthi</p>
-                  <p className='text-tertiary-container font-body font-medium text-sm'>Wedding photoshoot • Oct 2, 2026</p>
+              return <div className='flex flex-col md:flex-row md:items-center gap-5 p-4 hover:bg-surface-container rounded-md'>
+                <div className='flex gap-4 flex-1'>
+                  <div className='h-10 w-10 rounded-full bg-on-primary'>
+                    {/* Avatar */}
+                  </div>
+                  <div className='flex-1'>
+                    <p className='text-secondary font-body font-bold '>Ritik Awasthi</p>
+                    <p className='text-tertiary-container font-body font-medium text-sm'>Wedding photoshoot • Oct 2, 2026</p>
+                  </div>
                 </div>
 
-                <p className='text-primary-container font-body text-xs font-bold uppercase px-2 py-1 rounded-sm bg-primary-fixed-dim/10'>New Lead</p>
+                <div className='flex justify-between gap-10'>
+                  <p className='text-primary-container font-body text-xs font-bold uppercase px-2 py-1 rounded-sm bg-primary-fixed-dim/10'>New Lead</p>
 
-                <button className='text-secondary-fixed'><MoveRight size={17} /></button>
+                  <button className='text-secondary-fixed'><MoveRight size={17} /></button>
+                </div>
 
               </div>
             })

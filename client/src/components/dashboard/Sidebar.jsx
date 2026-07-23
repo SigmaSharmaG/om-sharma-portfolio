@@ -73,7 +73,7 @@ const Sidebar = () => {
         },
     ];
     return (
-        <div className='sticky top-0 max-h-screen w-68 border-r border-surface-container px-8 py-8'>
+        <div className='fixed md:sticky top-0 max-h-screen w-68 border-r border-surface-container px-8 py-8 z-50 bg-surface-lowest'>
             <div>
                 {/* Logo */}
                 <h2 className='font-display text-3xl uppercase text-primary font-semibold tracking-wide'>Om Sharma</h2>

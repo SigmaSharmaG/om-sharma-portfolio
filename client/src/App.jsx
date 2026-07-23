@@ -36,7 +36,7 @@ function App() {
             <Route index element={<Dashboard/>}/>
             <Route path='hero' element={<Hero/>}/>
             <Route path='enquiries' element={<Enquiries/>}/>
-
+            
 
           </Route>
         </Route>
