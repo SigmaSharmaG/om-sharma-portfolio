@@ -14,6 +14,7 @@ import Dashboard from './pages/admin/Dashboard'
 import Login from './pages/admin/Login'
 import Hero from './pages/admin/Hero'
 import Enquiries from './pages/admin/Enquiries'
+import PortfolioAdmin from './pages/admin/PortfolioAdmin'
 function App() {
 
   return (
@@ -35,6 +36,7 @@ function App() {
           <Route path='/admin' element={<DashboardLayout/>}>
             <Route index element={<Dashboard/>}/>
             <Route path='hero' element={<Hero/>}/>
+            <Route path='portfolio' element={<PortfolioAdmin/>}/>
             <Route path='enquiries' element={<Enquiries/>}/>
             
 
